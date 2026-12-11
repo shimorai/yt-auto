@@ -1,0 +1,6 @@
+secrets/
+data/
+tests/out/
+.venv/
+__pycache__/
+*.tmp

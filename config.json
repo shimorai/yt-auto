@@ -1,0 +1,47 @@
+{
+  "channel": {
+    "name": "AIテック速報",
+    "language": "ja",
+    "theme": "AI・テクノロジーの最新ニュースを60秒でわかりやすく解説する",
+    "target_viewer": "AIやテックに興味がある日本の社会人・学生"
+  },
+  "research": {
+    "feeds": [
+      "https://news.google.com/rss/search?q=%E7%94%9F%E6%88%90AI&hl=ja&gl=JP&ceid=JP:ja",
+      "https://news.google.com/rss/search?q=AI+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "https://hnrss.org/frontpage?points=150",
+      "https://www.itmedia.co.jp/news/subtop/aiplus/index.rdf"
+    ],
+    "max_items_per_feed": 15,
+    "max_age_hours": 36
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "max_seconds": 58,
+    "font": "",
+    "bgm": "",
+    "bgm_volume": 0.08,
+    "theme_colors": {
+      "background_top": "#0B1026",
+      "background_bottom": "#1B2A6B",
+      "accent": "#00E5FF",
+      "text": "#FFFFFF"
+    }
+  },
+  "tts": {
+    "engine": "edge",
+    "voice": "ja-JP-NanamiNeural",
+    "rate": "+15%"
+  },
+  "youtube": {
+    "privacy_status": "private",
+    "category_id": "28",
+    "default_tags": ["AI", "生成AI", "テックニュース", "Shorts"],
+    "made_for_kids": false,
+    "contains_synthetic_media": false
+  }
+}
